@@ -1,0 +1,2 @@
+image,egg_candidates,eggs,good,broken,review,ignored,baseline_broken,quadrant_broken,recovered,views,raw_cracks,merged_cracks,egg_detection_ms,model_inference_ms,five_region_inference_ms,inspection_ms,inference_ms_per_view,inference_ms_per_egg,inspection_ms_per_egg,processing_seconds,end_to_end_seconds
+GP_IMG20260919152125_01.jpg,26,25,3,7,15,1,4,3,3,106,7,7,44.028,518.897,868.222,877.411,4.895,34.729,35.096,0.995,1.003

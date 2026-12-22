@@ -1,0 +1,6 @@
+region,width,height,broken_detections,good_detections,inference_ms
+FULL,415,496,0,0,4.981
+TL,207,248,0,0,4.743
+TR,208,248,0,0,4.713
+BL,207,248,0,0,4.793
+BR,208,248,0,0,4.786

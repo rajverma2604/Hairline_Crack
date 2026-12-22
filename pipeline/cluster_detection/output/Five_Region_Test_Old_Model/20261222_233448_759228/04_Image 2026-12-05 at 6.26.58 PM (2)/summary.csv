@@ -1,0 +1,2 @@
+image,egg_candidates,eggs,good,broken,review,ignored,baseline_broken,quadrant_broken,recovered,views,raw_cracks,merged_cracks,egg_detection_ms,model_inference_ms,five_region_inference_ms,inspection_ms,inference_ms_per_view,inference_ms_per_egg,inspection_ms_per_egg,processing_seconds,end_to_end_seconds
+04_Image 2026-12-05 at 6.26.58 PM (2).jpeg,35,34,0,24,10,1,19,5,5,87,28,26,6.291,431.058,700.659,710.391,4.955,20.608,20.894,0.769,0.773

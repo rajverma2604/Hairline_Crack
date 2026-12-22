@@ -1,0 +1,2 @@
+image,egg_candidates,eggs,good,broken,review,ignored,baseline_broken,quadrant_broken,recovered,views,raw_cracks,merged_cracks,egg_detection_ms,model_inference_ms,five_region_inference_ms,inspection_ms,inference_ms_per_view,inference_ms_per_egg,inspection_ms_per_egg,processing_seconds,end_to_end_seconds
+WhatsApp Image 2026-12-05 at 6.26.58 PM (1).jpeg,35,35,1,28,6,0,18,10,10,83,33,32,6.614,399.231,657.936,668.058,4.81,18.798,19.087,0.727,0.731
