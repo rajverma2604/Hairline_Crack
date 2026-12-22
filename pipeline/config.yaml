@@ -1,0 +1,33 @@
+models:
+  egg: models/egg_counting.pt
+  crack: models/hairline_crack_detector.pt
+runtime:
+  device: 1
+egg_detection:
+  imgsz: 1280
+  confidence: 0.1
+  min_pixels: 24
+  max_det: 1000
+tracking:
+  tracker: bytetrack.yaml
+crack_detection:
+  imgsz: 1280
+  confidence: 0.5
+  batch_size: 4
+  padding: 0.03
+  inspect_every: 3
+  min_inspections: 3
+counting:
+  line_position: 0.9022309711286088
+  direction: down
+  hysteresis: 0.0
+output:
+  directory: output_video
+  log_every: 30
+conveyor:
+  length_mm: 304.8
+  speed_mm_s: 100
+zones:
+  start_mm: 25
+  stop_mm: 230
+  count_mm: 275

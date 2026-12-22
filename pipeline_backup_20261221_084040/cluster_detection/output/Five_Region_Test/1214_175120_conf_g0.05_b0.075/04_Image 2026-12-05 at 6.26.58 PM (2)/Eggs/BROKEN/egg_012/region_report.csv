@@ -1,0 +1,2 @@
+region,width,height,broken_detections,good_detections,inference_ms
+FULL,111,141,2,0,15.738

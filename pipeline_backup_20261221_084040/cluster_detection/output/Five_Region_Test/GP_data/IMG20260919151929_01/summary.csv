@@ -1,0 +1,2 @@
+image,egg_candidates,eggs,good,broken,review,ignored,baseline_broken,quadrant_broken,recovered,views,raw_cracks,merged_cracks,egg_detection_ms,model_inference_ms,five_region_inference_ms,inspection_ms,inference_ms_per_view,inference_ms_per_egg,inspection_ms_per_egg,processing_seconds,end_to_end_seconds
+IMG20260919151929_01.jpg,24,24,19,3,2,0,2,3,1,120,6,4,28.319,1874.183,2151.779,2175.419,15.618,89.657,90.642,2.276,2.281

@@ -1,0 +1,9 @@
+path: E:\ThingsI\Hairline_Crack_2\Hairline_Crack_2\dataset\Training_OBB
+train: images/train
+val: images/val
+
+nc: 2
+
+names:
+  0: Broken
+  1: Good

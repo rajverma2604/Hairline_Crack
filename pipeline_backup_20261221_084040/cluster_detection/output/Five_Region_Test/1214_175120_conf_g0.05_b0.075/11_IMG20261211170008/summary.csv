@@ -1,0 +1,2 @@
+image,egg_candidates,eggs,good,broken,review,ignored,baseline_broken,quadrant_broken,recovered,views,raw_cracks,merged_cracks,egg_detection_ms,model_inference_ms,five_region_inference_ms,inspection_ms,inference_ms_per_view,inference_ms_per_egg,inspection_ms_per_egg,processing_seconds,end_to_end_seconds
+11_IMG20261211170008.jpeg,32,30,1,17,12,2,15,2,2,87,24,20,26.8,1372.99,1591.158,1603.404,15.781,53.039,53.447,1.84,1.867

@@ -1,0 +1,4 @@
+image,egg_candidates,eggs,good,broken,review,ignored,baseline_broken,quadrant_broken,recovered,views,raw_cracks,merged_cracks,egg_detection_ms,model_inference_ms,five_region_inference_ms,inspection_ms,inference_ms_per_view,inference_ms_per_egg,inspection_ms_per_egg,processing_seconds,end_to_end_seconds
+IMG20260919151002_01.jpg,23,23,0,15,8,0,13,2,2,59,18,18,31.872,939.433,1108.42,1116.616,15.923,48.192,48.549,1.262,1.293
+IMG20260919152125_01.jpg,26,25,3,7,15,1,4,3,3,106,7,7,28.403,1675.994,1921.259,1927.589,15.811,76.85,77.104,1.973,1.978
+IMG20260919152202.jpg,27,27,2,2,23,0,1,1,1,130,3,2,27.618,2045.776,2360.407,2370.17,15.737,87.422,87.784,2.508,2.534

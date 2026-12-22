@@ -1,0 +1,5 @@
+image,egg_candidates,eggs,good,broken,review,ignored,baseline_broken,quadrant_broken,recovered,views,raw_cracks,merged_cracks,egg_detection_ms,model_inference_ms,five_region_inference_ms,inspection_ms,inference_ms_per_view,inference_ms_per_egg,inspection_ms_per_egg,processing_seconds,end_to_end_seconds
+WhatsApp Image 2026-12-05 at 6.26.57 PM.jpeg,50,48,2,38,8,2,37,34,1,240,163,110,30.685,3753.909,4499.524,4518.591,15.641,93.74,94.137,4.576,4.58
+WhatsApp Image 2026-12-05 at 6.26.58 PM (1).jpeg,35,35,4,29,2,0,21,29,8,175,122,91,25.188,2734.254,3247.045,3261.299,15.624,92.773,93.18,3.301,3.304
+WhatsApp Image 2026-12-05 at 6.26.58 PM (2).jpeg,35,34,1,24,9,1,19,24,5,170,102,68,15.762,2653.468,3164.861,3177.477,15.609,93.084,93.455,3.208,3.211
+WhatsApp Image 2026-12-05 at 6.26.58 PM.jpeg,35,35,1,27,7,0,24,26,3,175,125,86,15.684,2736.283,3259.725,3273.186,15.636,93.135,93.52,3.303,3.306
