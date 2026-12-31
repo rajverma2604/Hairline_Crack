@@ -1,0 +1,25 @@
+{
+    "model": "egg_detection_v2_640",
+    "source_onnx": "/home/plcadmin/Crack/conversion/onnx/egg_detection/export_640_20261231_174113_046167/egg_detection_v2_640.onnx",
+    "source_sha256": "96635208f290651a5b3d542dc61b111468f491a74e765fa5bf348da9033c0ee2",
+    "rknn": "/home/plcadmin/Crack/conversion/rknn/egg_detection/fp16/convert_640_20261231_174227_174331/egg_detection_v2_640_fp16.rknn",
+    "target": "rk3588",
+    "precision": "fp16",
+    "optimization_level": 3,
+    "input_size": 640,
+    "onnx_input_shape": [
+        1,
+        3,
+        640,
+        640
+    ],
+    "expected_output_shape": [
+        1,
+        5,
+        8400
+    ],
+    "size_mib": 7.19,
+    "sha256": "dcc98802fc07ebe607e0c341ce3a2f1baabf3fc8bf076d1ee378e9cfd8116377",
+    "conversion_seconds": 2.44,
+    "status": "PASSED"
+}
