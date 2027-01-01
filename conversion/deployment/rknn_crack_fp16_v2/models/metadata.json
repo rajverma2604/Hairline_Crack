@@ -1,0 +1,19 @@
+{
+    "version": "v2",
+    "format": "rknn",
+    "target_platform": "rk3588",
+    "precision": "fp16",
+    "architecture": "YOLO26s-OBB",
+    "task": "obb",
+    "classes": {
+        "0": "broken",
+        "1": "good"
+    },
+    "imgsz": 640,
+    "expected_output_shape": [
+        1,
+        300,
+        7
+    ],
+    "sha256": "c569b3f7bbb9973a208500b1bbc03f2f3b48389adb131528e3e8446fe1eb5f67"
+}

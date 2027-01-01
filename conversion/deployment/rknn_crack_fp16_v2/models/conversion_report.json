@@ -1,0 +1,26 @@
+{
+    "version": "v2",
+    "format": "rknn",
+    "target_platform": "rk3588",
+    "precision": "fp16",
+    "architecture": "YOLO26s-OBB",
+    "task": "obb",
+    "classes": {
+        "0": "broken",
+        "1": "good"
+    },
+    "imgsz": 640,
+    "expected_output_shape": [
+        1,
+        300,
+        7
+    ],
+    "sha256": "c569b3f7bbb9973a208500b1bbc03f2f3b48389adb131528e3e8446fe1eb5f67",
+    "source_onnx": "/home/plcadmin/Crack/conversion/onnx/crack_detection/export_640_20270101_152512_719948/crack_detection_v2_640.onnx",
+    "rknn": "/home/plcadmin/Crack/conversion/rknn/crack_detection/fp16/convert_640_20270101_152540_290829/crack_detection_v2_640_fp16.rknn",
+    "optimization_level": 3,
+    "size_mib": 21.44,
+    "conversion_seconds": 4.77,
+    "conversion_status": "PASSED",
+    "accuracy_validated": false
+}
