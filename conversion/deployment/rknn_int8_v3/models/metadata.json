@@ -1,0 +1,39 @@
+{
+    "model": "egg_detection_v3_640_split_int8",
+    "version": "v3",
+    "source_onnx": "/home/plcadmin/Crack/conversion/onnx/egg_detection/split_640/20270101_121943_266746/egg_detection_v3_640_split.onnx",
+    "source_sha256": "577ffa4b668dcc0d9ea35f384c1b0bc14a4653045ad32c714df4c686dd476f8f",
+    "rknn": "/home/plcadmin/Crack/conversion/rknn/egg_detection/int8/split_640/20270101_122204_140608/egg_detection_v3_640_split_int8.rknn",
+    "architecture": "YOLO11n",
+    "target_platform": "rk3588",
+    "format": "rknn",
+    "task": "detect",
+    "classes": {
+        "0": "egg"
+    },
+    "precision": "int8",
+    "imgsz": 640,
+    "output_type": "split",
+    "expected_outputs": [
+        [
+            1,
+            4,
+            8400
+        ],
+        [
+            1,
+            1,
+            8400
+        ]
+    ],
+    "calibration_images": 300,
+    "calibration_dataset": "/home/plcadmin/Crack/conversion/calibration/egg_detection/split_640/20270101_122138_945141/dataset.txt",
+    "single_core_mode": false,
+    "compress_weight": false,
+    "optimization_level": 3,
+    "sha256": "1336d81765522cb6c9a425d10724f0306efa225c727f991daacfd3220236a6af",
+    "size_mib": 4.571,
+    "conversion_seconds": 60.67,
+    "conversion_status": "PASSED",
+    "accuracy_validated": false
+}
